@@ -1,0 +1,6 @@
+{
+  "imports": {
+    "supabase": "https://deno.land/x/supabase@v2.0.0/mod.ts",
+    "stripe": "https://deno.land/x/stripe@v8.184.0/mod.ts"
+  }
+}
